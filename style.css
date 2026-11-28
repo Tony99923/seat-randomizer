@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+body {
+    max-width: 1400px;
+    margin: 16px auto;
+    padding: 0 12px;
+}
+.container{
+    display:flex;
+    gap:24px;
+    align-items:flex-start;
+}
+.left-panel{
+    width:420px;
+    flex-shrink:0;
+}
+.control-panel{
+    padding:16px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+textarea{
+    width:100%;
+    height:180px;
+    padding:8px;
+    margin:8px 0;
+}
+button{
+    padding:8px 12px;
+    margin:4px;
+    cursor:pointer;
+    font-size:15px;
+}
+.btn-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+}
+.stage{
+    text-align:center;
+    font-size:22px;
+    margin:10px 0 20px;
+    padding:8px;
+    background:#ddd;
+    border-radius:6px;
+}
+.classroom{
+    display:grid;
+    grid-template-columns: repeat(8, 90px);
+    gap:10px;
+}
+.seat{
+    width:90px;
+    height:90px;
+    border:2px solid #333;
+    border-radius:6px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:5px;
+    font-size:14px;
+    overflow:hidden;
+    position:relative;
+}
+.seat .del-x{
+    position:absolute;
+    top:2px;
+    left:2px;
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#d93025;
+    color:#fff;
+    font-size:13px;
+    line-height:18px;
+    text-align:center;
+    cursor:pointer;
+    z-index:5;
+    -webkit-user-select:none;
+    user-select:none;
+}
+.seat.edit-lift .del-x{
+    display:none;
+}
+.empty-cell{
+    visibility:hidden;
+    width:90px;
+    height:90px;
+}
+.male{
+    background:#b8d8ff;
+}
+.female{
+    background:#ffd8e8;
+}
+.empty{
+    background:#f3f3f3;
+    color:#999;
+}
+.seat .gender{
+    font-weight:bold;
+    font-size:16px;
+}
+.seat.edit-lift{
+    transform:scale(1.1);
+    z-index:10;
+    box-shadow:0 2px 10px rgba(0,0,0,0.3);
+    transition:transform .12s;
+}
+.seat.grabbable{
+    cursor:pointer;
+}
+.edit-mode-btn{
+    background:#1a7f37;
+    color:#fff;
+}
+.ghost-move{
+    position:fixed;
+    z-index:999;
+    pointer-events:none;
+    opacity:0.92;
+    box-shadow:0 6px 16px rgba(0,0,0,0.35);
+}
+.classroom.edit-on{
+    -webkit-user-select:none;
+    user-select:none;
+}
+.seat{
+    -webkit-tap-highlight-color:transparent;
+    -webkit-touch-callout:none;
+}
+.stat{
+    margin:10px 0;
+    color:#444;
+    font-size:14px;
+    line-height:1.7;
+}
+.signature{
+    text-align:right;
+    margin-top:16px;
+    margin-right:10px;
+    font-size:15px;
+    color:#555;
+    letter-spacing:0.5px;
+}
