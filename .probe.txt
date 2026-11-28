@@ -1,3 +1,1 @@
-line1 "quoted" \backslash
-line2 中文 & <tag> 讲台
-第三行	制表
+@/home/user/Doubao/chats/38456965635404034/seat-randomizer/README.md
